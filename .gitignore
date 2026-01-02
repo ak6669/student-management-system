@@ -1,0 +1,14 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Database
+*.db
+
+# Virtual environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
